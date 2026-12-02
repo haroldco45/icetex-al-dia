@@ -1,7 +1,12 @@
 {
-  "actualizado": "2026-12-01T07:02:14-05:00",
+  "actualizado": "2026-12-02T06:02:34-05:00",
   "fuente": "Google Noticias y YouTube (robot cada 30 min)",
   "fotos": [
+    {
+      "src": "https://caracoltv.brightspotcdn.com/dims4/default/937d1b4/2147483647/strip/true/crop/1280x720+0+0/resize/1280x720!/format/webp/quality/75/?url=https%3A%2F%2Fcaracol-brightspot.s3.us-west-2.amazonaws.com%2Fa1%2F68%2F9d23a6f44b3b8bc3185c34f75f3d%2Fchima.jpg",
+      "medio": "Noticias Caracol",
+      "url": "https://www.noticiascaracol.com/estilo-de-vida/icetex-abrio-becas-para-estudiar-maestrias-y-doctorados-en-china-requisitos-y-como-aplicar-so35"
+    },
     {
       "src": "https://caracol.com.co/resizer/v2/JK6QGNVT3NCBHOZXT3YNQS3NZU.jpeg?auth=11eaa643466b9c82f6382681ed8a55714641f7d26bbd04c177c3e0d89d877d96&quality=70&width=1200&height=675&focal=666,469",
       "medio": "Caracol Radio",
@@ -11,6 +16,11 @@
       "src": "https://caracol.com.co/resizer/v2/JK6QGNVT3NCBHOZXT3YNQS3NZU.jpeg?auth=11eaa643466b9c82f6382681ed8a55714641f7d26bbd04c177c3e0d89d877d96&quality=70&width=1200&height=675&focal=666,469",
       "medio": "Caracol Radio",
       "url": "https://caracol.com.co/2026/11/30/icetex-recorrio-centroabastos-la-isla-y-piedecuesta-en-santander-para-acercar-creditos-educativos/"
+    },
+    {
+      "src": "https://web.icetex.gov.co/documents/20122/3873989/imagen-pieza-grafica-campana-acuerdos-sin-estres-con-icetex-con-letras-blancas-franja-amarilla-sobre-fondo-morado.jpg/9d8108d6-4ffd-97bc-457c-396ac79742a1?version=1.0&t=1796072699843&download=true",
+      "medio": "ICETEX",
+      "url": "https://web.icetex.gov.co/es/-/icetex-extiende-su-campana-acuerdos-hasta-19-diciembre-que-mas-beneficiarios-se-pongan-dia-accedan-beneficios"
     },
     {
       "src": "https://gec.hsbnoticias.com/uploads/articles/36094b1f-61e6-448c-8324-b9767716be86.webp",
@@ -31,213 +41,212 @@
       "src": "https://www.bing.com/th?id=ONUT.RzV_WV6JEPiFyCurDZghlQ&pid=News&w=1200&h=675&c=7",
       "medio": "RED+ Noticias",
       "url": "https://redmas.com.co/economia/no-vamos--vicepresidente-jose-manuel-restrepo-anuncia-que-pasara-con-el-icetex-y-hace-promesa-a-estudiantes-20261128-0019.html"
-    },
-    {
-      "src": "https://www.bing.com/th?id=ONUT.RzV_WV6JEPiFyCurDZghlQ&pid=News&w=1200&h=675&c=7",
-      "medio": "Red+ Noticias",
-      "url": "https://redmas.com.co/economia/no-vamos--vicepresidente-jose-manuel-restrepo-anuncia-que-pasara-con-el-icetex-y-hace-promesa-a-estudiantes-20261128-0019.html"
-    },
-    {
-      "src": "https://assets.rcnradio.com/assets/cms/icetex_acuerdo_de_pago_90bacd0b94.webp",
-      "medio": "Newsroom RCN Radio",
-      "url": "https://newsroom.rcnradio.com/colombia/icetex-amplia-plazo-para-creditos-educativos-de-estudiantes-afectados-por-el-terremoto-requisitos-y-fechas"
     }
   ],
   "videos": [
     {
-      "id": "wZflCmturJ4",
-      "titulo": "Educación financiera con ICETEX [Parte 3/5] | ¡Etapas en tu plan de pagos!",
+      "id": "Ku24fEyYQqg",
+      "titulo": "Educación financiera con ICETEX [Parte 1/5] | ¡Conoce la historia de Camila!",
       "canal": "ICETEX",
       "hace": "hace 4 a",
-      "imagen": "https://i.ytimg.com/vi/wZflCmturJ4/hqdefault.jpg",
-      "visto": "2026-12-01T12:02:14.946Z"
+      "imagen": "https://i.ytimg.com/vi/Ku24fEyYQqg/hqdefault.jpg",
+      "visto": "2026-12-02T11:02:34.925Z"
     },
     {
-      "id": "GQ06bLwtroo",
-      "titulo": "Icetex lanza programa de ahorro desde la infancia para estudios superiores",
-      "canal": "NotiCentro CM&",
-      "hace": "hace 8 a",
-      "imagen": "https://i.ytimg.com/vi/GQ06bLwtroo/hqdefault.jpg",
-      "visto": "2026-12-01T12:02:14.946Z"
-    },
-    {
-      "id": "FlgI6vuz_E4",
-      "titulo": "CAPACITACIÓN FINANCIERA EN EL ICETEX",
-      "canal": "Tu Canal Colombia",
-      "hace": "hace 1 a",
-      "imagen": "https://i.ytimg.com/vi/FlgI6vuz_E4/hqdefault.jpg",
-      "visto": "2026-12-01T12:02:14.946Z"
-    },
-    {
-      "id": "U7AfydzxvEA",
-      "titulo": "FL -  10 Oct 2025 | Flash Informativo | Denuncian presuntas irregularidades en el ICETEX.",
-      "canal": "Canal Congreso Colombia ",
-      "hace": "hace 1 a",
-      "imagen": "https://i.ytimg.com/vi/U7AfydzxvEA/hqdefault.jpg",
-      "visto": "2026-12-01T12:02:14.461Z"
-    },
-    {
-      "id": "R0tH1tjl3cY",
-      "titulo": "#SHORTS La contraloría descubrió irregularidades en algunos créditos del ICETEX.",
-      "canal": "Lainfo 360",
-      "hace": "hace 3 a",
-      "imagen": "https://i.ytimg.com/vi/R0tH1tjl3cY/hqdefault.jpg",
-      "visto": "2026-12-01T12:02:14.461Z"
-    },
-    {
-      "id": "GAaBrxpqoMY",
-      "titulo": "Irregularidades en los créditos del Icetex y en el manejo del PAE",
-      "canal": "Caracol Radio",
-      "hace": "hace 3 a",
-      "imagen": "https://i.ytimg.com/vi/GAaBrxpqoMY/hqdefault.jpg",
-      "visto": "2026-12-01T12:02:14.461Z"
-    },
-    {
-      "id": "918WOWCmq6w",
-      "titulo": "Aprende a registrar tu cuenta bancaria y actualizar tus datos en #ICETEXVirtual",
+      "id": "mMQaw79dIrI",
+      "titulo": "¿Qué es y cómo funciona el crédito educativo ICETEX?",
       "canal": "ICETEX",
-      "hace": "hace 1 a",
-      "imagen": "https://i.ytimg.com/vi/918WOWCmq6w/hqdefault.jpg",
-      "visto": "2026-12-01T12:02:14.461Z"
+      "hace": "hace 7 a",
+      "imagen": "https://i.ytimg.com/vi/mMQaw79dIrI/hqdefault.jpg",
+      "visto": "2026-12-02T11:02:34.925Z"
     },
     {
-      "id": "41VqXjaywhU",
-      "titulo": "No hay plata para congelar intereses en los créditos de ICETEX",
-      "canal": "W Radio Colombia",
-      "hace": "hace 3 a",
-      "imagen": "https://i.ytimg.com/vi/41VqXjaywhU/hqdefault.jpg",
-      "visto": "2026-12-01T12:02:14.461Z"
-    },
-    {
-      "id": "F6U96KLDtQA",
-      "titulo": "Audiencia Pública de Rendición de Cuentas #ICETEX",
+      "id": "jrTZJZB2mzI",
+      "titulo": "¿Sabías que puedes pagar tu crédito del #ICETEX más rápido y ahorrar en intereses?",
       "canal": "ICETEX",
-      "hace": "Transmitido hace 4 m",
-      "imagen": "https://i.ytimg.com/vi/F6U96KLDtQA/hqdefault.jpg",
-      "visto": "2026-12-01T12:02:13.963Z"
-    },
-    {
-      "id": "TWpQ6jav1PQ",
-      "titulo": "LA VERDAD SOBRE SUBSIDIO DEL ICETEX QUE PUSO PETRO Y AHORA SE DESMONTA",
-      "canal": "Colombia Indignada",
-      "hace": "hace 1 a",
-      "imagen": "https://i.ytimg.com/vi/TWpQ6jav1PQ/hqdefault.jpg",
-      "visto": "2026-12-01T12:02:13.963Z"
-    },
-    {
-      "id": "BZKEI9t83jg",
-      "titulo": "El ICETEX ya no funcionará como un banco.",
-      "canal": "A Fondo ",
-      "hace": "hace 4 a",
-      "imagen": "https://i.ytimg.com/vi/BZKEI9t83jg/hqdefault.jpg",
-      "visto": "2026-12-01T12:02:13.963Z"
-    },
-    {
-      "id": "IvhB6vEApTo",
-      "titulo": "¿Otra vez con los usuarios del ICETEX? Prometieron condonar las deudas, nunca lo hicieron.",
-      "canal": "Jota Rincon (Julieth)",
-      "hace": "hace 5 m",
-      "imagen": "https://i.ytimg.com/vi/IvhB6vEApTo/hqdefault.jpg",
-      "visto": "2026-12-01T12:02:13.963Z"
-    },
-    {
-      "id": "toJ7VZz-SN4",
-      "titulo": "¿Por qué Petro quita los subsidios al ICETEX? #shorts",
-      "canal": "Chiriguana Stereo 107.7",
-      "hace": "hace 1 a",
-      "imagen": "https://i.ytimg.com/vi/toJ7VZz-SN4/hqdefault.jpg",
-      "visto": "2026-12-01T12:02:13.963Z"
-    },
-    {
-      "id": "P1eo8qa2z5Q",
-      "titulo": "El ICETEX abre postulaciones para nuevos créditos educativos 2026 1",
-      "canal": "Noticias NVC",
       "hace": "hace 8 m",
-      "imagen": "https://i.ytimg.com/vi/P1eo8qa2z5Q/hqdefault.jpg",
-      "visto": "2026-12-01T12:02:13.963Z"
+      "imagen": "https://i.ytimg.com/vi/jrTZJZB2mzI/hqdefault.jpg",
+      "visto": "2026-12-02T11:02:34.925Z"
     },
     {
-      "id": "6mGR26U52Xk",
-      "titulo": "¡ABELARDO ANUNCIÓ ALIVIOS EN EL ICETEX: CONDONACIÓN DE HASTA EL 100 % DE LOS INTERESES! #Shorts",
-      "canal": "Medellín_Sin_Izquierda",
-      "hace": "hace 3 días",
-      "imagen": "https://i.ytimg.com/vi/6mGR26U52Xk/hqdefault.jpg",
-      "visto": "2026-12-01T12:02:13.963Z"
-    },
-    {
-      "id": "sjaZ4mun138",
-      "titulo": "ICETEX pausa cobros: la universidad no es refugio de violencia",
-      "canal": "Camilo Florido",
-      "hace": "hace 1 m",
-      "imagen": "https://i.ytimg.com/vi/sjaZ4mun138/hqdefault.jpg",
-      "visto": "2026-12-01T12:02:13.963Z"
-    },
-    {
-      "id": "XBfK_6rn2x0",
-      "titulo": "Icetex: los alivios que anunció De La Espriella #Shorts",
-      "canal": "Noticolombia",
-      "hace": "hace 2 días",
-      "imagen": "https://i.ytimg.com/vi/XBfK_6rn2x0/hqdefault.jpg",
-      "visto": "2026-12-01T12:02:13.963Z"
-    },
-    {
-      "id": "v6W-RYrXwGc",
-      "titulo": "¿Qué pasará con los estudiantes beneficiarios de tasa cero interés del Icetex?",
-      "canal": "W Radio Colombia",
-      "hace": "hace 3 a",
-      "imagen": "https://i.ytimg.com/vi/v6W-RYrXwGc/hqdefault.jpg",
-      "visto": "2026-12-01T12:02:13.963Z"
-    },
-    {
-      "id": "f4s5l0DUV1s",
-      "titulo": "BUENAS NOTICIAS para usuarios del ICETEX",
-      "canal": "Portal Informativo Regional",
-      "hace": "hace 5 m",
-      "imagen": "https://i.ytimg.com/vi/f4s5l0DUV1s/hqdefault.jpg",
-      "visto": "2026-12-01T12:02:13.963Z"
-    },
-    {
-      "id": "wV4zeORCAD0",
-      "titulo": "Falta poco para que tu talento sea visto | Convocatoria Crédito Educativo ICETEX 2027-1",
-      "canal": "ICETEX",
-      "hace": "hace 1 m",
-      "imagen": "https://i.ytimg.com/vi/wV4zeORCAD0/hqdefault.jpg",
-      "visto": "2026-12-01T12:02:13.364Z"
-    },
-    {
-      "id": "YA3bgxxnWt4",
-      "titulo": "¿Cómo firmar las garantías de tu crédito ICETEX? Hazlo paso a paso",
-      "canal": "ICETEX",
-      "hace": "hace 3 sem.",
-      "imagen": "https://i.ytimg.com/vi/YA3bgxxnWt4/hqdefault.jpg",
-      "visto": "2026-12-01T12:02:13.364Z"
-    },
-    {
-      "id": "Pt-5F8Pr6po",
-      "titulo": "Lanzamiento de la Convocatoria 2027 - 1 | #ICETEX",
-      "canal": "ICETEX",
-      "hace": "Transmitido hace 1 m",
-      "imagen": "https://i.ytimg.com/vi/Pt-5F8Pr6po/hqdefault.jpg",
-      "visto": "2026-12-01T12:02:13.364Z"
-    },
-    {
-      "id": "TlYY_D12eqc",
-      "titulo": "¿Cómo corregir mis documentos cargados en el formulario de solicitud de crédito del ICETEX?",
-      "canal": "ICETEX",
-      "hace": "hace 3 sem.",
-      "imagen": "https://i.ytimg.com/vi/TlYY_D12eqc/hqdefault.jpg",
-      "visto": "2026-12-01T12:02:13.364Z"
-    },
-    {
-      "id": "ffaY5GqMQVA",
-      "titulo": "ICETEX abre postulaciones para nuevos créditos educativos 2026-1 en programas de pregrado y posgrado",
+      "id": "n-Si4X8sHO4",
+      "titulo": "El ICETEX brindará 9.000 créditos educativos adicionales para convocatorias en 2026",
       "canal": "ICETEX",
       "hace": "hace 9 m",
-      "imagen": "https://i.ytimg.com/vi/ffaY5GqMQVA/hqdefault.jpg",
-      "visto": "2026-12-01T12:02:13.364Z"
+      "imagen": "https://i.ytimg.com/vi/n-Si4X8sHO4/hqdefault.jpg",
+      "visto": "2026-12-02T11:02:34.925Z"
+    },
+    {
+      "id": "KEh3gYUl9bg",
+      "titulo": "Crédito educativo del ICETEX",
+      "canal": "ICETEX",
+      "hace": "hace 10 a",
+      "imagen": "https://i.ytimg.com/vi/KEh3gYUl9bg/hqdefault.jpg",
+      "visto": "2026-12-02T11:02:34.925Z"
+    },
+    {
+      "id": "1CImBsnFbAU",
+      "titulo": "¿Qué tiene ICETEX para que puedas acceder a la educación  superior?",
+      "canal": "ICETEX",
+      "hace": "Transmitido hace 6 a",
+      "imagen": "https://i.ytimg.com/vi/1CImBsnFbAU/hqdefault.jpg",
+      "visto": "2026-12-02T11:02:34.925Z"
+    },
+    {
+      "id": "-i6Zj4Or2EM",
+      "titulo": "Icetex sacará créditos de contingencia para beneficiarios de educación superior",
+      "canal": "GESTIÓN SOLIDARIA",
+      "hace": "Transmitido hace 3 a",
+      "imagen": "https://i.ytimg.com/vi/-i6Zj4Or2EM/hqdefault.jpg",
+      "visto": "2026-12-02T11:02:34.925Z"
+    },
+    {
+      "id": "AxYy4ve5_Cg",
+      "titulo": "MinTIC culpa a Icetex por escándalo de becas",
+      "canal": "W Radio Colombia",
+      "hace": "hace 2 a",
+      "imagen": "https://i.ytimg.com/vi/AxYy4ve5_Cg/hqdefault.jpg",
+      "visto": "2026-12-02T11:02:34.361Z"
+    },
+    {
+      "id": "94rwWqz9ScA",
+      "titulo": "Juliana Guerrero habría pedido un crédito en el ICETEX por 11 millones de pesos",
+      "canal": "Informándome ",
+      "hace": "hace 1 a",
+      "imagen": "https://i.ytimg.com/vi/94rwWqz9ScA/hqdefault.jpg",
+      "visto": "2026-12-02T11:02:34.361Z"
+    },
+    {
+      "id": "xKfAbZBLaFI",
+      "titulo": "¡En pausa subsidios del @ICETEX por irregularidades!",
+      "canal": "Programas del Congreso",
+      "hace": "hace 3 a",
+      "imagen": "https://i.ytimg.com/vi/xKfAbZBLaFI/hqdefault.jpg",
+      "visto": "2026-12-02T11:02:34.360Z"
+    },
+    {
+      "id": "iYlK9joumaA",
+      "titulo": "Auditoría Financiera de la CGR revela irregularidades en los giros del ICETEX por $115.512 millones",
+      "canal": "Contraloría General de la República de Colombia ",
+      "hace": "hace 3 a",
+      "imagen": "https://i.ytimg.com/vi/iYlK9joumaA/hqdefault.jpg",
+      "visto": "2026-12-02T11:02:34.360Z"
+    },
+    {
+      "id": "pD3xSwiVz6g",
+      "titulo": "POR IRREGULARIDADES EN EL ICETEX SUSPENDEN CRÉDITOS",
+      "canal": "Gs Noticias",
+      "hace": "hace 3 a",
+      "imagen": "https://i.ytimg.com/vi/pD3xSwiVz6g/hqdefault.jpg",
+      "visto": "2026-12-02T11:02:34.360Z"
+    },
+    {
+      "id": "rYeLAHN_iiI",
+      "titulo": "Créditos irregulares en Icetex - Teleantioquia Noticias",
+      "canal": "Teleantioquia Noticias",
+      "hace": "hace 3 a",
+      "imagen": "https://i.ytimg.com/vi/rYeLAHN_iiI/hqdefault.jpg",
+      "visto": "2026-12-02T11:02:34.360Z"
+    },
+    {
+      "id": "gMIgvL7oFF0",
+      "titulo": "Irregularidades en el ICETEX",
+      "canal": "INFORMATIVO TELESANGIL",
+      "hace": "hace 3 a",
+      "imagen": "https://i.ytimg.com/vi/gMIgvL7oFF0/hqdefault.jpg",
+      "visto": "2026-12-02T11:02:34.360Z"
+    },
+    {
+      "id": "727lNG6QQTo",
+      "titulo": "Irregularidades icetex",
+      "canal": "Oscar Carvajal",
+      "hace": "hace 12 a",
+      "imagen": "https://i.ytimg.com/vi/727lNG6QQTo/hqdefault.jpg",
+      "visto": "2026-12-02T11:02:34.360Z"
+    },
+    {
+      "id": "DAWPXpi36PE",
+      "titulo": "Irregularidades en el caso Juliana Guerrero: ¿Cómo obtuvo el Icetex su crédito?",
+      "canal": "Política al Día Colombia",
+      "hace": "hace 1 a",
+      "imagen": "https://i.ytimg.com/vi/DAWPXpi36PE/hqdefault.jpg",
+      "visto": "2026-12-02T11:02:34.360Z"
+    },
+    {
+      "id": "zruolNoRM2E",
+      "titulo": "¡Que no te engañen! En el ICETEX no tenemos intermediarios",
+      "canal": "ICETEX",
+      "hace": "hace 3 a",
+      "imagen": "https://i.ytimg.com/vi/zruolNoRM2E/hqdefault.jpg",
+      "visto": "2026-12-02T11:02:34.360Z"
+    },
+    {
+      "id": "suMg3QdH_aA",
+      "titulo": "El Tigre 🐅 califica como ABOMINABLE lo hecho por #Petro en el Icetex",
+      "canal": "Abelardo de la Espriella Presidente",
+      "hace": "hace 4 días",
+      "imagen": "https://i.ytimg.com/vi/suMg3QdH_aA/hqdefault.jpg",
+      "visto": "2026-12-02T11:02:34.360Z"
+    },
+    {
+      "id": "sRha1H2Doe8",
+      "titulo": "Richard Caicedo, nuevo presidente del ICETEX de De La Espriella | Vanguardia",
+      "canal": "VANGUARDIA",
+      "hace": "hace 3 m",
+      "imagen": "https://i.ytimg.com/vi/sRha1H2Doe8/hqdefault.jpg",
+      "visto": "2026-12-02T11:02:33.791Z"
+    },
+    {
+      "id": "wBltB9sJnww",
+      "titulo": "Icetex suspende cobro de créditos y congela intereses a más de 44.000 afectados por el terremoto",
+      "canal": "Antioquia Amanece",
+      "hace": "hace 3 m",
+      "imagen": "https://i.ytimg.com/vi/wBltB9sJnww/hqdefault.jpg",
+      "visto": "2026-12-02T11:02:33.791Z"
+    },
+    {
+      "id": "HHQ-Rz8vJe0",
+      "titulo": "GOBIERNO ANUNCIA ALIVIÓ PARA CRÉDITOS DEL ICETEX ",
+      "canal": "El Cocuy Al Día ",
+      "hace": "hace 3 m",
+      "imagen": "https://i.ytimg.com/vi/HHQ-Rz8vJe0/hqdefault.jpg",
+      "visto": "2026-12-02T11:02:33.791Z"
+    },
+    {
+      "id": "f4Iv8ZnZOWk",
+      "titulo": "¡Facilita la Legalización de tu Crédito con el ICETEX!",
+      "canal": "ICETEX",
+      "hace": "hace 1 m",
+      "imagen": "https://i.ytimg.com/vi/f4Iv8ZnZOWk/hqdefault.jpg",
+      "visto": "2026-12-02T11:02:33.198Z"
+    },
+    {
+      "id": "yGFu2NRhEr0",
+      "titulo": "¿Cómo renovar tu crédito con #ICETEX? | Te lo explicamos",
+      "canal": "ICETEX",
+      "hace": "hace 1 a",
+      "imagen": "https://i.ytimg.com/vi/yGFu2NRhEr0/hqdefault.jpg",
+      "visto": "2026-12-02T11:02:33.198Z"
+    },
+    {
+      "id": "3nCN9moudk4",
+      "titulo": "¿Dificultad de pago de las cuotas del crédito de ICETEX? Ya viene la Jornada de Soluciones",
+      "canal": "ICETEX",
+      "hace": "hace 6 m",
+      "imagen": "https://i.ytimg.com/vi/3nCN9moudk4/hqdefault.jpg",
+      "visto": "2026-12-02T11:02:33.198Z"
     }
   ],
   "noticias": [
+    {
+      "titulo": "Icetex abri&#243; becas para estudiar maestr&#237;as y doctorados en China: requisitos y c&#243;mo aplicar",
+      "medio": "Noticias Caracol",
+      "fecha": "2026-12-01T09:28:00.000Z",
+      "url": "https://www.noticiascaracol.com/estilo-de-vida/icetex-abrio-becas-para-estudiar-maestrias-y-doctorados-en-china-requisitos-y-como-aplicar-so35",
+      "imagen": "https://caracoltv.brightspotcdn.com/dims4/default/937d1b4/2147483647/strip/true/crop/1280x720+0+0/resize/1280x720!/format/webp/quality/75/?url=https%3A%2F%2Fcaracol-brightspot.s3.us-west-2.amazonaws.com%2Fa1%2F68%2F9d23a6f44b3b8bc3185c34f75f3d%2Fchima.jpg",
+      "tema": "creditos",
+      "hd": true
+    },
     {
       "titulo": "Icetex recorrió Centroabastos, La Isla y Piedecuesta en Santander, para acercar créditos educativos",
       "medio": "Caracol Radio",
@@ -253,6 +262,15 @@
       "fecha": "2026-11-30T04:29:00.000Z",
       "url": "https://caracol.com.co/2026/11/30/icetex-recorrio-centroabastos-la-isla-y-piedecuesta-en-santander-para-acercar-creditos-educativos/",
       "imagen": "https://caracol.com.co/resizer/v2/JK6QGNVT3NCBHOZXT3YNQS3NZU.jpeg?auth=11eaa643466b9c82f6382681ed8a55714641f7d26bbd04c177c3e0d89d877d96&quality=70&width=1200&height=675&focal=666,469",
+      "tema": "contratos",
+      "hd": true
+    },
+    {
+      "titulo": "El ICETEX extiende su campa&#241;a de acuerdos hasta el 19 de diciembre para que m&#225;s beneficiarios se pongan al d&#237;a y accedan a beneficios",
+      "medio": "ICETEX",
+      "fecha": "2026-11-29T16:00:00.000Z",
+      "url": "https://web.icetex.gov.co/es/-/icetex-extiende-su-campana-acuerdos-hasta-19-diciembre-que-mas-beneficiarios-se-pongan-dia-accedan-beneficios",
+      "imagen": "https://web.icetex.gov.co/documents/20122/3873989/imagen-pieza-grafica-campana-acuerdos-sin-estres-con-icetex-con-letras-blancas-franja-amarilla-sobre-fondo-morado.jpg/9d8108d6-4ffd-97bc-457c-396ac79742a1?version=1.0&t=1796072699843&download=true",
       "tema": "contratos",
       "hd": true
     },
@@ -693,6 +711,15 @@
       "hd": true
     },
     {
+      "titulo": "Cuatro proyectos impulsar&#225;n la recuperaci&#243;n de regiones afectadas por el terremoto, con inversi&#243;n de $1.000 millones del ICETEX",
+      "medio": "web.icetex",
+      "fecha": "2026-11-22T16:00:00.000Z",
+      "url": "https://web.icetex.gov.co/-/cuatro-proyectos-impulsaran-recuperacion-regiones-afectadas-terremoto-con-inversion-1000-millones-icetex",
+      "imagen": "https://web.icetex.gov.co/documents/20122/3873989/imagen-presidente-icetex-richard-caicedo-con-casco-seguridad-conversando-con-asistente-durante-visita.jpg/ea6ca38c-b80b-17cd-7f9b-690aa7c95d3a?version=1.0&t=1795444853382&download=true",
+      "tema": "contratos",
+      "hd": true
+    },
+    {
       "titulo": "Icetex abrió campaña de donaciones para apoyar a 3.500 estudiantes afectados por el terremoto",
       "medio": "Digame.com.co",
       "fecha": "2026-11-22T14:45:48.000Z",
@@ -1096,32 +1123,6 @@
       "imagen": "https://gec.hsbnoticias.com/uploads/articles/b60fd2dd-b9ed-4967-97d8-9944519bd668.webp",
       "tema": "creditos",
       "hd": true
-    },
-    {
-      "titulo": "Icetex anuncia condonaci&#243;n de hasta el 100 % en intereses para deudores morosos",
-      "medio": "Diario del Sur",
-      "fecha": "2026-11-14T14:02:00.000Z",
-      "url": "https://www.diariodelsur.com.co/noticias/icetex-anuncia-condonacion-de-hasta-el-100-en-intereses-para-deudores-morosos",
-      "imagen": "https://gec.hsbnoticias.com/uploads/articles/34811a10-5ef4-4887-b5de-7c5966e458dc.webp",
-      "tema": "creditos",
-      "hd": true
-    },
-    {
-      "titulo": "ICETEX condonar&#225; hasta el 100 % de intereses a beneficiarios con cr&#233;ditos en mora",
-      "medio": "RTVC Noticias",
-      "fecha": "2026-11-14T12:46:00.000Z",
-      "url": "https://www.rtvcnoticias.com/actualidad/educacion/icetex-condonara-hasta-el-100-de-intereses-por-mora-en-noviembre",
-      "imagen": "https://rtvc-informativo.s3.amazonaws.com/assets/public/2026-11/icetex-condonara-hasta-el-100-de-intereses-por-mora-en-noviembre.jpg",
-      "tema": "contratos",
-      "hd": true
-    },
-    {
-      "titulo": "ICETEX condonará hasta el 100 % de intereses a beneficiarios con créditos en mora",
-      "medio": "RTVC Noticias",
-      "fecha": "2026-11-14T08:00:00.000Z",
-      "url": "https://www.rtvcnoticias.com/actualidad/educacion/icetex-condonara-hasta-el-100-de-intereses-por-mora-en-noviembre",
-      "imagen": "https://rtvc-informativo.s3.amazonaws.com/assets/public/2026-11/icetex-condonara-hasta-el-100-de-intereses-por-mora-en-noviembre.jpg",
-      "tema": "creditos"
     }
   ]
 }
