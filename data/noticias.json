@@ -1,7 +1,12 @@
 {
-  "actualizado": "2026-12-04T03:26:50-05:00",
+  "actualizado": "2026-12-04T12:13:56-05:00",
   "fuente": "Google Noticias y YouTube (robot cada 30 min)",
   "fotos": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Finca_cafetera_en_Pitalito,_Huila,_Colombia.jpg",
+      "medio": "Diario del Sur",
+      "url": "https://www.diariodelsur.com.co/noticias/icetex-recibe-proyectos-de-desarrollo-rural-en-cinco-departamentos"
+    },
     {
       "src": "https://gec.hsbnoticias.com/uploads/articles/86855d52-45dd-4886-868b-4d557562c6ae.webp",
       "medio": "Diario del Sur",
@@ -36,11 +41,6 @@
       "src": "https://caracol.com.co/resizer/v2/DSLURTE5X5E2RHPUASFI6T4WKY.png?auth=2fda1f102b28653f73bf5a8e028e1ab20c9aa1d9ad71fe062f75ad572d007f83&quality=70&width=1200&height=675&smart=true",
       "medio": "Caracol Radio",
       "url": "https://caracol.com.co/2026/12/02/icetex-traera-expertos-de-estados-unidos-para-reconstruir-cinco-regiones-tras-el-terremoto/"
-    },
-    {
-      "src": "https://caracoltv.brightspotcdn.com/dims4/default/937d1b4/2147483647/strip/true/crop/1280x720+0+0/resize/1280x720!/format/webp/quality/75/?url=https%3A%2F%2Fcaracol-brightspot.s3.us-west-2.amazonaws.com%2Fa1%2F68%2F9d23a6f44b3b8bc3185c34f75f3d%2Fchima.jpg",
-      "medio": "Noticias Caracol",
-      "url": "https://www.noticiascaracol.com/estilo-de-vida/icetex-abrio-becas-para-estudiar-maestrias-y-doctorados-en-china-requisitos-y-como-aplicar-so35"
     }
   ],
   "videos": [
@@ -238,6 +238,23 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "ICETEX recibe proyectos de desarrollo rural en cinco departamentos",
+      "medio": "Diario del Sur",
+      "fecha": "2026-12-04T05:51:00.000Z",
+      "url": "https://www.diariodelsur.com.co/noticias/icetex-recibe-proyectos-de-desarrollo-rural-en-cinco-departamentos",
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Finca_cafetera_en_Pitalito,_Huila,_Colombia.jpg",
+      "tema": "ahorro",
+      "hd": true
+    },
+    {
+      "titulo": "De la Espriella apuesta por recuperar el ICETEX y ampliar créditos educativos",
+      "medio": "HSB Noticias",
+      "fecha": "2026-12-04T03:18:58.000Z",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZnB4TXI4MHR1NGxVbGNteThlS3h0NFhySmY3TTNhUnR6dVFkSDJwWjVYS0tGa2dVTi1xYzlDX1A4ZE1zWmtpYy01NGlxZ01kMVVsNTBiSlNWcnRvaXNiUVN0Z2lPdEotSnZQYUVnbG15bmVYdXpSNzJjaTd4a3pOdzJnZHJZNjBuREZIVDVSRmtnaEN4ZUlQRF80Q2Q0cTA4QWpHQjktQVpxeWZKdVpn?oc=5",
+      "imagen": "",
+      "tema": "creditos"
+    },
     {
       "titulo": "De la Espriella apuesta por recuperar el ICETEX y ampliar cr&#233;ditos educativos",
       "medio": "Diario del Sur",
@@ -1106,23 +1123,6 @@
       "imagen": "https://www.elespectador.com/wp-content/uploads/elespectador/2VROMBZUONGJTNWHXSFF67VIHY.jpg?resize=1200,630",
       "tema": "creditos",
       "hd": true
-    },
-    {
-      "titulo": "Icetex anuncia condonaci&#243;n de hasta el 100% de intereses: &#191;qui&#233;nes pueden acceder?",
-      "medio": "Noticias Caracol",
-      "fecha": "2026-11-18T10:26:00.000Z",
-      "url": "https://www.noticiascaracol.com/estilo-de-vida/icetex-anuncia-condonacion-de-hasta-el-100-de-intereses-quienes-pueden-acceder-so35",
-      "imagen": "https://caracoltv.brightspotcdn.com/dims4/default/f8d2ee9/2147483647/strip/true/crop/1280x720+0+0/resize/1280x720!/format/webp/quality/75/?url=https%3A%2F%2Fcaracol-brightspot.s3.us-west-2.amazonaws.com%2F28%2F76%2Fb6e6da894aa1a096dff18cf9a0dd%2Ficetex-1.jpg",
-      "tema": "contratos",
-      "hd": true
-    },
-    {
-      "titulo": "¿Quiere estudiar una maestría o doctorado en China? El Icetex abre convocatoria de becas",
-      "medio": "El Espectador",
-      "fecha": "2026-11-18T08:00:00.000Z",
-      "url": "https://www.elespectador.com/educacion/quiere-estudiar-una-maestria-o-doctorado-en-china-el-icetex-abre-convocatoria-de-becas/",
-      "imagen": "https://www.elespectador.com/wp-content/uploads/elespectador/2VROMBZUONGJTNWHXSFF67VIHY.jpg?resize=1200,630",
-      "tema": "creditos"
     }
   ]
 }
