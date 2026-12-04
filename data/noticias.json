@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-12-03T08:39:30-05:00",
+  "actualizado": "2026-12-04T03:26:50-05:00",
   "fuente": "Google Noticias y YouTube (robot cada 30 min)",
   "fotos": [
+    {
+      "src": "https://gec.hsbnoticias.com/uploads/articles/86855d52-45dd-4886-868b-4d557562c6ae.webp",
+      "medio": "Diario del Sur",
+      "url": "https://www.diariodelsur.com.co/noticias/de-la-espriella-apuesta-por-recuperar-el-icetex-y-ampliar-creditos-educativos"
+    },
+    {
+      "src": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/20/6b00ab7eb91db.jpeg",
+      "medio": "El Tiempo",
+      "url": "https://www.eltiempo.com/vida/medio-ambiente/fulbright-colombia-e-icetex-buscan-seleccionar-hasta-cinco-especialistas-de-estados-unidos-para-asesorar-proyectos-de-reconstruccion-tras-terremoto-3606772"
+    },
+    {
+      "src": "https://d33tk5b80rpokn.cloudfront.net/images/estudiantes-colombianos-buscan-en-panama-becas-y-alternativas-al-icetex-requisitos-20261202-201203_20261202_201203_twitter.jpg",
+      "medio": "Minuto60",
+      "url": "https://www.minuto60.com/mundo/ifarhu-panama-estudiantes-colombianos-buscan-opciones-icetex/20130"
+    },
     {
       "src": "https://www.infobae.com/resizer/v2/ZC5J7E5OUNAVZJYJNE2MGVVQ4I.jpg?auth=dc6490f6dac488610ac595441cb9fd988c9cbc5a98cc2409b0e3b00b59fd7fca&smart=true&width=1024&height=512&quality=85",
       "medio": "Infobae",
@@ -13,6 +28,11 @@
       "url": "https://www.minuto60.com/mundo/ifarhu-panama-estudiantes-colombianos-buscan-opciones-icetex/20130"
     },
     {
+      "src": "https://gec.hsbnoticias.com/uploads/articles/318fbb75-4435-4676-8242-be9ba78ea34c.webp",
+      "medio": "Diario del Sur",
+      "url": "https://www.diariodelsur.com.co/noticias/presidencia-de-la-republica-de-colombia-e-icetex-comunicados-oficiales-del-27-y-30-de-nov"
+    },
+    {
       "src": "https://caracol.com.co/resizer/v2/DSLURTE5X5E2RHPUASFI6T4WKY.png?auth=2fda1f102b28653f73bf5a8e028e1ab20c9aa1d9ad71fe062f75ad572d007f83&quality=70&width=1200&height=675&smart=true",
       "medio": "Caracol Radio",
       "url": "https://caracol.com.co/2026/12/02/icetex-traera-expertos-de-estados-unidos-para-reconstruir-cinco-regiones-tras-el-terremoto/"
@@ -21,26 +41,6 @@
       "src": "https://caracoltv.brightspotcdn.com/dims4/default/937d1b4/2147483647/strip/true/crop/1280x720+0+0/resize/1280x720!/format/webp/quality/75/?url=https%3A%2F%2Fcaracol-brightspot.s3.us-west-2.amazonaws.com%2Fa1%2F68%2F9d23a6f44b3b8bc3185c34f75f3d%2Fchima.jpg",
       "medio": "Noticias Caracol",
       "url": "https://www.noticiascaracol.com/estilo-de-vida/icetex-abrio-becas-para-estudiar-maestrias-y-doctorados-en-china-requisitos-y-como-aplicar-so35"
-    },
-    {
-      "src": "https://caracol.com.co/resizer/v2/JK6QGNVT3NCBHOZXT3YNQS3NZU.jpeg?auth=11eaa643466b9c82f6382681ed8a55714641f7d26bbd04c177c3e0d89d877d96&quality=70&width=1200&height=675&focal=666,469",
-      "medio": "Caracol Radio",
-      "url": "https://caracol.com.co/2026/11/30/icetex-recorrio-centroabastos-la-isla-y-piedecuesta-en-santander-para-acercar-creditos-educativos/"
-    },
-    {
-      "src": "https://caracol.com.co/resizer/v2/JK6QGNVT3NCBHOZXT3YNQS3NZU.jpeg?auth=11eaa643466b9c82f6382681ed8a55714641f7d26bbd04c177c3e0d89d877d96&quality=70&width=1200&height=675&focal=666,469",
-      "medio": "Caracol Radio",
-      "url": "https://caracol.com.co/2026/11/30/icetex-recorrio-centroabastos-la-isla-y-piedecuesta-en-santander-para-acercar-creditos-educativos/"
-    },
-    {
-      "src": "https://web.icetex.gov.co/documents/20122/3873989/imagen-pieza-grafica-campana-acuerdos-sin-estres-con-icetex-con-letras-blancas-franja-amarilla-sobre-fondo-morado.jpg/9d8108d6-4ffd-97bc-457c-396ac79742a1?version=1.0&t=1796072699843&download=true",
-      "medio": "ICETEX",
-      "url": "https://web.icetex.gov.co/es/-/icetex-extiende-su-campana-acuerdos-hasta-19-diciembre-que-mas-beneficiarios-se-pongan-dia-accedan-beneficios"
-    },
-    {
-      "src": "https://gec.hsbnoticias.com/uploads/articles/36094b1f-61e6-448c-8324-b9767716be86.webp",
-      "medio": "Diario del Sur",
-      "url": "https://www.diariodelsur.com.co/noticias/icetex-anuncia-alivios-de-deuda-para-miles-de-colombianos"
     }
   ],
   "videos": [
@@ -239,6 +239,24 @@
   ],
   "noticias": [
     {
+      "titulo": "De la Espriella apuesta por recuperar el ICETEX y ampliar cr&#233;ditos educativos",
+      "medio": "Diario del Sur",
+      "fecha": "2026-12-03T16:00:00.000Z",
+      "url": "https://www.diariodelsur.com.co/noticias/de-la-espriella-apuesta-por-recuperar-el-icetex-y-ampliar-creditos-educativos",
+      "imagen": "https://gec.hsbnoticias.com/uploads/articles/86855d52-45dd-4886-868b-4d557562c6ae.webp",
+      "tema": "ahorro",
+      "hd": true
+    },
+    {
+      "titulo": "Fulbright Colombia e Icetex buscan seleccionar hasta cinco especialistas de Estados Unidos para asesorar proyectos de reconstrucci&#243;n tras terremoto",
+      "medio": "El Tiempo",
+      "fecha": "2026-12-03T09:25:00.000Z",
+      "url": "https://www.eltiempo.com/vida/medio-ambiente/fulbright-colombia-e-icetex-buscan-seleccionar-hasta-cinco-especialistas-de-estados-unidos-para-asesorar-proyectos-de-reconstruccion-tras-terremoto-3606772",
+      "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/20/6b00ab7eb91db.jpeg",
+      "tema": "contratos",
+      "hd": true
+    },
+    {
       "titulo": "De la Espriella convierte la recuperaci&#243;n del ICETEX en la bandera de su apuesta por la educaci&#243;n privada",
       "medio": "EL PA&#205;S",
       "fecha": "2026-12-03T01:31:00.000Z",
@@ -251,8 +269,8 @@
       "titulo": "Estudiantes colombianos buscan en Panamá becas y alternativas al Icetex: requisitos",
       "medio": "Minuto60",
       "fecha": "2026-12-03T01:21:13.000Z",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUENiOHVOUGFFZHpjY0NvSFJ6aUJrTnI0YzA0LXlfYzFNdE5fTWRpVFNBZHNyQ0dHYndUcDFXRG5qNnhTa2d0Q1BJMEV6bUZma2x6SllLSVlqWlE3b3BXd2V0SzZxYUNuWHRldzBGSFhiRzE4RkFfVjdaRXNuQjk3WGF3b05ISmZzWHhWTEYzd2VZQ0x6aDZORy14SVdGUQ?oc=5",
-      "imagen": "",
+      "url": "https://www.minuto60.com/mundo/ifarhu-panama-estudiantes-colombianos-buscan-opciones-icetex/20130",
+      "imagen": "https://d33tk5b80rpokn.cloudfront.net/images/estudiantes-colombianos-buscan-en-panama-becas-y-alternativas-al-icetex-requisitos-20261202-201203_20261202_201203_twitter.jpg",
       "tema": "creditos"
     },
     {
@@ -278,7 +296,7 @@
       "medio": "Diario del Sur",
       "fecha": "2026-12-02T10:24:00.000Z",
       "url": "https://www.diariodelsur.com.co/noticias/presidencia-de-la-republica-de-colombia-e-icetex-comunicados-oficiales-del-27-y-30-de-nov",
-      "imagen": "",
+      "imagen": "https://gec.hsbnoticias.com/uploads/articles/318fbb75-4435-4676-8242-be9ba78ea34c.webp",
       "tema": "ahorro",
       "hd": true
     },
@@ -1105,24 +1123,6 @@
       "url": "https://www.elespectador.com/educacion/quiere-estudiar-una-maestria-o-doctorado-en-china-el-icetex-abre-convocatoria-de-becas/",
       "imagen": "https://www.elespectador.com/wp-content/uploads/elespectador/2VROMBZUONGJTNWHXSFF67VIHY.jpg?resize=1200,630",
       "tema": "creditos"
-    },
-    {
-      "titulo": "Deudores del Icetex podr&#225;n recibir beneficio para pagar sus cr&#233;ditos: estos son los requisitos",
-      "medio": "Pulzo",
-      "fecha": "2026-11-18T06:52:00.000Z",
-      "url": "https://www.pulzo.com/economia/deudores-icetex-podran-recibir-beneficio-pagar-sus-creditos-PP5358618A",
-      "imagen": "https://d2yoo3qu6vrk5d.cloudfront.net/images/20261118145306/17d79570-d51b-48b4-bcae-3c788f03dc58.jpg",
-      "tema": "creditos",
-      "hd": true
-    },
-    {
-      "titulo": "Aprender alem&#225;n gratis ahora ser&#225; posible: Icetex lanza plataforma con 25 cursos disponibles para colombianos",
-      "medio": "Red+ Noticias",
-      "fecha": "2026-11-17T17:51:00.000Z",
-      "url": "https://redmas.com.co/colombia/aprender-aleman-gratis-ahora-sera-posible-icetex-lanza-plataforma-con-25-cursos-disponibles-para-colombianos-20261117-0030.html",
-      "imagen": "https://www.bing.com/th?id=ONUT.Fs5bIMrrRVItKmlGvn2fxw&pid=News&w=1200&h=675&c=7",
-      "tema": "creditos",
-      "hd": true
     }
   ]
 }
